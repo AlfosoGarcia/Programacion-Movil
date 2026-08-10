@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PurchaseOrderProcessing.API/PurchaseOrderProcessing.API.csproj" />
+    <Project Path="src/PurchaseOrderProcessing.Application/PurchaseOrderProcessing.Application.csproj" />
+    <Project Path="src/PurchaseOrderProcessing.Domain/PurchaseOrderProcessing.Domain.csproj" />
+    <Project Path="src/PurchaseOrderProcessing.Infrastructure/PurchaseOrderProcessing.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PurchaseOrderProcessing.Tests/PurchaseOrderProcessing.Tests.csproj" />
+  </Folder>
+</Solution>
